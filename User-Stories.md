@@ -47,7 +47,7 @@ I would like to be able to see tasks that I have created or have been assigned t
 * Tasks can be viewed individually in order to edit their content or delete them.
 
 ## Messages
-As a logged in user, I would like to be able to create edit and delete messages between friends I follow. This functionality will be incorporated with websockets.
+As a logged in user, I would like to be able to create edit and delete messages with any other user. This functionality will be incorporated with websockets.
 ### Acceptance Criteria
 * On the bottom right hand side of the page, there is a bar to pop open, which will display friends and new/old message.
 * User can send new messages to friends and edit those messages.
